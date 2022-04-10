@@ -1,57 +1,3 @@
-<style>
-.formula {
-	margin:0in 0.15in 8pt;
-    font-size:16px;
-    font-family:verdana, geneva, sans-serif;
-    line-height:150%;
-	text-indent: -0.15in;
-    padding-left: 0.25in;
-}
-table {
-	width:432.15pt;
-	border-collapse:collapse;
-}
-tr {
-	height:15.75pt;
-}
-td {
-	border-width:1px 1pt 1pt;
-	border-style:none solid solid;
-	border-color:rgb(0,0,0);
-	padding:0in 5.4pt;
-	width:48pt;
-	height:15.75pt;
-	background-color:transparent;
-	font-size:10pt;
-	font-family:Verdana, sans-serif;
-	margin:0in 0in 0pt;
-	text-align:center;
-	line-height:normal;
-}
-td.header {
-	border-width:1pt 1pt 1pt 1px;
-	border-style:solid solid solid solid;
-	border-color:rgb(0,0,0);
-	padding:0in 5.4pt;
-	width:48pt;
-	height:15.75pt;
-	background-color:transparent;
-	text-align:center;
-	font-weight:bold;
-}
-td.header2 {
-	border-width:1pt 1pt 2pt 1px;
-	border-style:solid solid double solid;
-	border-color:rgb(0,0,0);
-	padding:0in 5.4pt;
-	width:48pt;
-	height:15.75pt;
-	background-color:transparent;
-	text-align:center;
-	font-weight:bold;
-}
-</style>
-
 # A Method for Modeling Atmospheres in Kerbal Space Program
 
 In recent months I have become rather proficient at developing atmospheric models for Kerbal Space Program.  It started with my own mod, [Realistic Atmospheres](https://forum.kerbalspaceprogram.com/index.php?/topic/128858-112-realistic-atmospheres/), in December-2015.  Since then I have developed atmospheres for [Real Solar System](https://forum.kerbalspaceprogram.com/index.php?/topic/50471-112-real-solar-system-v1120-may-7/), [Outer Planets Mod](https://forum.kerbalspaceprogram.com/index.php?/topic/93999-112-outer-planets-mod-20-complete-overhaul-better-terrain-nicer-terrain-textures-improved-scatter-etc-21-may/), [Revamped Stock Solar System](https://forum.kerbalspaceprogram.com/index.php?/topic/134360-112-v04-revamped-stock-solar-system/), and others.  Throughout the process I have steadily improved and formalized by methods.  In this tutorial I describe my technique so that other developers can, if they want to, use it to create their own atmospheres.
@@ -1181,3 +1127,58 @@ Atmosphere
 ```
 
 Originally published on [Forum](https://forum.kerbalspaceprogram.com/index.php?/topic/142686-modeling-atmospheres-in-ksp/) ([mirror](https://web.archive.org/web/20220409130930/https://forum.kerbalspaceprogram.com/index.php?/topic/142686-modeling-atmospheres-in-ksp/)) by [OhioBob](https://forum.kerbalspaceprogram.com/index.php?/profile/128005-ohiobob/) at June 28, 2016 (last edit at December 1, 2021)
+
+- - -
+<style>
+.formula {
+	margin:0in 0.15in 8pt;
+    font-size:16px;
+    font-family:verdana, geneva, sans-serif;
+    line-height:150%;
+	text-indent: -0.15in;
+    padding-left: 0.25in;
+}
+table {
+	width:432.15pt;
+	border-collapse:collapse;
+}
+tr {
+	height:15.75pt;
+}
+td {
+	border-width:1px 1pt 1pt;
+	border-style:none solid solid;
+	border-color:rgb(0,0,0);
+	padding:0in 5.4pt;
+	width:48pt;
+	height:15.75pt;
+	background-color:transparent;
+	font-size:10pt;
+	font-family:Verdana, sans-serif;
+	margin:0in 0in 0pt;
+	text-align:center;
+	line-height:normal;
+}
+td.header {
+	border-width:1pt 1pt 1pt 1px;
+	border-style:solid solid solid solid;
+	border-color:rgb(0,0,0);
+	padding:0in 5.4pt;
+	width:48pt;
+	height:15.75pt;
+	background-color:transparent;
+	text-align:center;
+	font-weight:bold;
+}
+td.header2 {
+	border-width:1pt 1pt 2pt 1px;
+	border-style:solid solid double solid;
+	border-color:rgb(0,0,0);
+	padding:0in 5.4pt;
+	width:48pt;
+	height:15.75pt;
+	background-color:transparent;
+	text-align:center;
+	font-weight:bold;
+}
+</style>
