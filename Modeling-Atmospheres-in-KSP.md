@@ -6,22 +6,22 @@ In recent months I have become rather proficient at developing atmospheric model
 
 Before developing an atmospheric model, some basic information about the planet and its atmosphere is needed.  Let’s say we want to develop an atmospheric model for the fictional moon [Pandora](http://james-camerons-avatar.wikia.com/wiki/Pandora) from the movie Avatar.  From the link provided we have the following,
 
-Diameter = 11447 km
-Surface gravity = 0.8 g
-Atmospheric density = 1.2 × Earth
-Surface pressure = 0.9 atm
+<p class="formula">Diameter = 11447 km</p>
+<p class="formula">Surface gravity = 0.8 g</p>
+<p class="formula">Atmospheric density = 1.2 × Earth</p>
+<p class="formula">Surface pressure = 0.9 atm</p>
 
 To produce a realistic atmosphere, it is necessary to apply the equations to a life-sized model.  Therefore, for now, we’ll leave Pandora’s diameter as is.  However, if it is our plan to produce a stock-sized analog, we’ll eventually have to scale it down.
 
 From the given atmospheric gases and their percentages, we can estimate the molar mass.  And from the density, pressure and [molar mass](https://en.wikipedia.org/wiki/Molar_mass), we can calculate the temperature using the [ideal gas law](https://en.wikipedia.org/wiki/Ideal_gas_law).  Performing these calculations we obtain,
 
-Molar mass = 0.0374 kg/mol (assuming 21% oxygen)
-Surface temperature = 280 K
+<p class="formula">Molar mass = 0.0374 kg/mol (assuming 21% oxygen)</p>
+<p class="formula">Surface temperature = 280 K</p>
 
 And finally, we’re given
 
-Axial tilt = 29°
-Variation in illumination = 10%
+<p class="formula">Axial tilt = 29°</p>
+<p class="formula">Variation in illumination = 10%</p>
 
 This gives us the basic information needed to begin our model.
 
